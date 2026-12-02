@@ -15,6 +15,9 @@
 #ifndef MEMORY_TOOLS__COUNT_FUNCTION_OCCURRENCES_IN_BACKTRACE_HPP_
 #define MEMORY_TOOLS__COUNT_FUNCTION_OCCURRENCES_IN_BACKTRACE_HPP_
 
+#include <stdexcept>
+#include <type_traits>
+
 #include "./safe_fwrite.hpp"
 
 #if defined(_WIN32) || defined(__QNXNTO__) || defined(__ANDROID__)
@@ -28,7 +31,6 @@
 #include <cstring>
 #include <dlfcn.h>
 #include <execinfo.h>
-#include <stdexcept>
 
 #endif  // defined(_WIN32) || defined(__ANDROID__)
 
