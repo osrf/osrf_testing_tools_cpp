@@ -255,3 +255,25 @@ TEST(TestMemoryTools, test_static_allocation_alignment) {
     ASSERT_TRUE(allocator.deallocate(memory));
   }
 }
+
+TEST(TestMemoryTools, test_static_allocation_exhaustion) {
+  static constexpr size_t allocator_size = 0x1000;
+  osrf_testing_tools_cpp::memory_tools::impl::StaticAllocator<allocator_size> allocator;
+
+  // Requests larger than the remaining space must fail.
+  EXPECT_EQ(allocator.allocate(allocator_size * 2), nullptr);
+  EXPECT_NE(allocator.allocate(allocator_size / 2), nullptr);
+  EXPECT_EQ(allocator.allocate(allocator_size), nullptr);
+  EXPECT_NE(allocator.allocate(allocator_size / 2), nullptr);
+  EXPECT_EQ(allocator.allocate(1), nullptr);
+}
+
+TEST(TestMemoryTools, test_static_reallocate_nullptr) {
+  static constexpr size_t allocator_size = 0x1000;
+  osrf_testing_tools_cpp::memory_tools::impl::StaticAllocator<allocator_size> allocator;
+
+  // Like realloc(), reallocate(nullptr, size) behaves like allocate(size).
+  void * memory = allocator.reallocate(nullptr, 16);
+  EXPECT_NE(memory, nullptr);
+  EXPECT_TRUE(allocator.pointer_belongs_to_allocator(memory));
+}

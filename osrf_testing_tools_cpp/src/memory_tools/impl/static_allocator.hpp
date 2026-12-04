@@ -60,7 +60,7 @@ public:
   allocate(size_t size)
   {
     const size_t aligned_size = align_up(size, MAX_ALIGN);
-    if (aligned_size <= static_cast<size_t>(std::distance(end_, stack_pointer_))) {
+    if (aligned_size <= static_cast<size_t>(std::distance(stack_pointer_, end_))) {
       uint8_t * result = stack_pointer_;
       stack_pointer_ += aligned_size;
       return result;
@@ -72,6 +72,9 @@ public:
   void *
   reallocate(void * memory_in, size_t size)
   {
+    if (nullptr == memory_in) {
+      return this->allocate(size);
+    }
     if (!pointer_belongs_to_allocator(memory_in)) {
       SAFE_FWRITE(stderr,
         "StaticAllocator::reallocate(): asked to reallocate extra-allocator memory\n");
