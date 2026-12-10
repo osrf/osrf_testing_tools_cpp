@@ -2,8 +2,8 @@
 Changelog for package osrf_testing_tools_cpp
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+2.4.0 (2026-12-10)
+------------------
 * Enable the memory tools preload on aarch64 (`#103 <https://github.com/osrf/osrf_testing_tools_cpp/issues/103>`_)
 * Fix StaticAllocator bounds check and reallocate(nullptr) (`#101 <https://github.com/osrf/osrf_testing_tools_cpp/issues/101>`_)
 * Include <stdexcept> and <type_traits> on all platforms (`#100 <https://github.com/osrf/osrf_testing_tools_cpp/issues/100>`_)
