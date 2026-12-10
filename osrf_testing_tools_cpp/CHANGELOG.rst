@@ -2,8 +2,8 @@
 Changelog for package osrf_testing_tools_cpp
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+2.3.2 (2026-12-10)
+------------------
 * Include ``<stdexcept>`` and ``<type_traits>`` on all platforms (`#100 <https://github.com/osrf/osrf_testing_tools_cpp/issues/100>`_) (`#102 <https://github.com/osrf/osrf_testing_tools_cpp/issues/102>`_)
 * Fix ``StaticAllocator`` bounds check and ``reallocate(nullptr)`` (`#101 <https://github.com/osrf/osrf_testing_tools_cpp/issues/101>`_) (`#104 <https://github.com/osrf/osrf_testing_tools_cpp/issues/104>`_)
 * Contributors: Chris Lalancette, Claude Opus 5.5
