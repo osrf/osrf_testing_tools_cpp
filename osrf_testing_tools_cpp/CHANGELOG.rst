@@ -2,6 +2,15 @@
 Changelog for package osrf_testing_tools_cpp
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* Enable the memory tools preload on aarch64 (`#103 <https://github.com/osrf/osrf_testing_tools_cpp/issues/103>`_)
+* Fix StaticAllocator bounds check and reallocate(nullptr) (`#101 <https://github.com/osrf/osrf_testing_tools_cpp/issues/101>`_)
+* Include <stdexcept> and <type_traits> on all platforms (`#100 <https://github.com/osrf/osrf_testing_tools_cpp/issues/100>`_)
+* Use the SPDX identifier Apache-2.0 in package.xml license tags (`#99 <https://github.com/osrf/osrf_testing_tools_cpp/issues/99>`_)
+* removed unused include (`#98 <https://github.com/osrf/osrf_testing_tools_cpp/issues/98>`_)
+* Contributors: Alejandro Hernández Cordero, Chris Lalancette, Michael Carroll
+
 2.3.1 (2026-04-30)
 ------------------
 * fix cmake min version (`#96 <https://github.com/osrf/osrf_testing_tools_cpp/issues/96>`_)

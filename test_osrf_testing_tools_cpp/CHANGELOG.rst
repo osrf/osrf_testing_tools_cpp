@@ -2,6 +2,11 @@
 Changelog for package test_osrf_testing_tools_cpp
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* Use the SPDX identifier Apache-2.0 in package.xml license tags (`#99 <https://github.com/osrf/osrf_testing_tools_cpp/issues/99>`_)
+* Contributors: Michael Carroll
+
 2.3.1 (2026-04-30)
 ------------------
 * fix cmake deprecation  (`#94 <https://github.com/osrf/osrf_testing_tools_cpp/issues/94>`_)
